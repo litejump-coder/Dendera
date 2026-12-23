@@ -29,6 +29,12 @@ The `print/` folder holds a version made for 3D printing. It is a single waterti
 
 On a Bambu Lab P1S, slicing with tree supports and a 5 mm outer brim gives about 2 h 41 min and 51 g of PLA.
 
+## Micro to macro world
+
+`vr/micro-to-macro-world.html` is a 3D world to walk through in a browser. It travels from a single point on a rock to a whole world folded into a torus, with the avatar inside. See [vr/README.md](vr/README.md).
+
+![A grid of rocky land folded into a torus, with the avatar inside](renders/micro_to_macro_world.png)
+
 ## Dimensions
 
 At scene scale, 1 unit = 1 m.
