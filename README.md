@@ -51,7 +51,7 @@ The STL is exported at 1 m = 30 mm.
 
 Open `build_sketch_cage.py` in Blender's Scripting tab and press **Run Script**. It builds everything into a new scene called "Sketch Cage" and leaves your other scenes alone.
 
-All the measurements are at the top of the script. Change them and run it again to get a new version.
+All the measurements are at the top of the script. Change them and run it again to make a new version.
 
 Made with Blender 5.2.
 
