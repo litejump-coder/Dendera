@@ -47,6 +47,10 @@ At scene scale, 1 unit = 1 m.
 
 The STL is exported at 1 m = 30 mm.
 
+## Unreal to Unity port
+
+The `unreal_to_unity/` folder holds two scripts that carry the full station from Unreal into Unity. See [its instructions](unreal_to_unity/README.md).
+
 ## Rebuilding or changing it
 
 Open `build_sketch_cage.py` in Blender's Scripting tab and press **Run Script**. It builds everything into a new scene called "Sketch Cage" and leaves your other scenes alone.
